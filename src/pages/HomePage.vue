@@ -1,11 +1,12 @@
 <!-- src/pages/HomePage.vue — หน้าแรก (สัปดาห์ 11) -->
 <template>
   <section class="hero">
-    <h1 tabindex="-1">ยินดีต้อนรับสู่ร้านค้าชุมชน โดย ณัฐริกา กาฬษร</h1>
+    <h1 tabindex="-1">ยินดีต้อนรับสู่ร้านค้าชุมชน </h1>
     <p class="lead">
       สินค้าทำมือจากวิสาหกิจชุมชนผู้สูงวัยในจังหวัดสุพรรณบุรี ทุกการสั่งซื้อช่วยสร้างรายได้ให้ผู้สูงอายุในชุมชน
     </p>
     <router-link class="btn btn-big" to="/products">ดูสินค้าทั้งหมด →</router-link>
+    <p><router-link  to="/about">รู้จักร้านของเรา→</router-link></p>
   </section>
 
   <section class="info" aria-labelledby="how-title">
